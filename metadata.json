@@ -1,0 +1,6 @@
+{
+  "name": "NetLimit — Huawei Wi-Fi & Speed Controller",
+  "description": "Mobile-first Android & web controller for Huawei routers to inspect Wi-Fi properties, manage connected devices, and configure per-device KB/s bandwidth limits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
